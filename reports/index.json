@@ -1,0 +1,172 @@
+{
+ "reports": [
+  {
+   "id": "2026-11-23_2026-11-29",
+   "from": "2026-11-23",
+   "to": "2026-11-29",
+   "fileName": "institut-masovoyi-informaciyi_articles_2026-11-30_09-55-27.xlsx",
+   "fileHash": "bb39326bf98d3295f97d5fac9012d34e3bff4e7bd23ceae5fe583b58bccdf864",
+   "savedAt": "2026-11-30T09:57:44.691Z",
+   "v": "2.0.0",
+   "materials": 322,
+   "viewsAll": 478486,
+   "viewsEditorial": 455495
+  },
+  {
+   "id": "2026-11-16_2026-11-22",
+   "from": "2026-11-16",
+   "to": "2026-11-22",
+   "fileName": "institut-masovoyi-informaciyi_articles_2026-11-23_08-58-44.xlsx",
+   "fileHash": "b02e6703f32252e1249e69bbd201fdc2ae9c07458d5bc92a4c7945d5d0002b68",
+   "savedAt": "2026-11-23T09:02:06.410Z",
+   "v": "2.0.0",
+   "materials": 279,
+   "viewsAll": 453798,
+   "viewsEditorial": 396253
+  },
+  {
+   "id": "2026-11-09_2026-11-15",
+   "from": "2026-11-09",
+   "to": "2026-11-15",
+   "fileName": "institut-masovoyi-informaciyi_articles_2026-11-16_09-28-47.xlsx",
+   "fileHash": "4ac1934e29c3ad259fd02c7cb3bbb51b5f9ecec6639a386f369ac16a53899ead",
+   "savedAt": "2026-11-16T09:30:23.560Z",
+   "v": "2.0.0",
+   "materials": 228,
+   "viewsAll": 1172613,
+   "viewsEditorial": 1131635
+  },
+  {
+   "id": "2026-11-02_2026-11-08",
+   "from": "2026-11-02",
+   "to": "2026-11-08",
+   "fileName": "institut-masovoyi-informaciyi_articles_2026-11-09_08-51-23.xlsx",
+   "fileHash": "85f10cb11dab7950a34fb36e38aedb0b778de4fc6375a8ec7e5b9dcb97e65b71",
+   "savedAt": "2026-11-09T08:53:03.501Z",
+   "v": "2.0.0",
+   "materials": 278,
+   "viewsAll": 284297,
+   "viewsEditorial": 239622
+  },
+  {
+   "id": "2026-10-26_2026-11-01",
+   "from": "2026-10-26",
+   "to": "2026-11-01",
+   "fileName": "institut-masovoyi-informaciyi_articles_2026-11-02_09-01-45.xlsx",
+   "fileHash": "c7be397ca0e760158510736a8ab140248a1765a1d5f2aa68969c5c16a3356365",
+   "savedAt": "2026-11-02T09:04:19.761Z",
+   "v": "2.0.0",
+   "materials": 243,
+   "viewsAll": 297775,
+   "viewsEditorial": 253944
+  },
+  {
+   "id": "2026-10-01_2026-10-31",
+   "from": "2026-10-01",
+   "to": "2026-10-31",
+   "fileName": "institut-masovoyi-informaciyi_articles_2026-11-02_10-28-30.xlsx",
+   "fileHash": "0a626751c84a3f18c99b60fa6494ed6f03e50294584fbe9b123d2eab80660735",
+   "savedAt": "2026-11-02T10:31:17.174Z",
+   "v": "2.0.0",
+   "materials": 1011,
+   "viewsAll": 1942096,
+   "viewsEditorial": 1485239
+  },
+  {
+   "id": "2026-10-19_2026-10-25",
+   "from": "2026-10-19",
+   "to": "2026-10-25",
+   "fileName": "institut-masovoyi-informaciyi_articles_2026-10-26_08-34-56.xlsx",
+   "fileHash": "016a3ef6ca12bd6dc43d6429af56a5c949de72e78bd4c094cc6f0fc3e407f227",
+   "savedAt": "2026-10-26T22:01:17.694Z",
+   "v": "2.0.0",
+   "materials": 227,
+   "viewsAll": 308043,
+   "viewsEditorial": 191141
+  },
+  {
+   "id": "2026-10-12_2026-10-18",
+   "from": "2026-10-12",
+   "to": "2026-10-18",
+   "fileName": "institut-masovoyi-informaciyi_articles_2026-10-19_08-13-41.xlsx",
+   "fileHash": "e1a6049645f66aabe1e91c781fd7e03074a47db7ea6a245fff37d0735cc5eab9",
+   "savedAt": "2026-10-27T08:48:23.451Z",
+   "v": "2.0.0",
+   "materials": 189,
+   "viewsAll": 699221,
+   "viewsEditorial": 629282
+  },
+  {
+   "id": "2026-09-28_2026-10-11",
+   "from": "2026-09-28",
+   "to": "2026-10-11",
+   "fileName": "institut-masovoyi-informaciyi_articles_2026-10-12_07-13-42.xlsx",
+   "fileHash": "e1a7f42c6c00559d3dc2611703986e7f9054c3a1b9741594f8630deccc920964",
+   "savedAt": "2026-10-27T08:52:43.949Z",
+   "v": "2.0.0",
+   "materials": 457,
+   "viewsAll": 812997,
+   "viewsEditorial": 481620
+  },
+  {
+   "id": "2026-09-21_2026-09-27",
+   "from": "2026-09-21",
+   "to": "2026-09-27",
+   "fileName": "institut-masovoyi-informaciyi_articles_2026-09-28_07-51-10.xlsx",
+   "fileHash": "3af4963574680f700a1bd037d10960bd868e44081b89d4f86ff653b5670c49f8",
+   "savedAt": "2026-10-27T08:55:59.417Z",
+   "v": "2.0.0",
+   "materials": 207,
+   "viewsAll": 336077,
+   "viewsEditorial": 277834
+  },
+  {
+   "id": "2026-09-14_2026-09-20",
+   "from": "2026-09-14",
+   "to": "2026-09-20",
+   "fileName": "institut-masovoyi-informaciyi_articles_2026-09-21_08-27-12.xlsx",
+   "fileHash": "49f2aaaa575e90dd4a7c4633b7104e1782d54280232d0bfc1dd32f9fe2f7b935",
+   "savedAt": "2026-10-27T08:57:33.194Z",
+   "v": "2.0.0",
+   "materials": 191,
+   "viewsAll": 215417,
+   "viewsEditorial": 144100
+  },
+  {
+   "id": "2026-09-07_2026-09-13",
+   "from": "2026-09-07",
+   "to": "2026-09-13",
+   "fileName": "institut-masovoyi-informaciyi_articles_2026-09-14_07-22-14.xlsx",
+   "fileHash": "c48936a134490500cf34fe3c8d4853705c768c52822f03ae63775d21524a239a",
+   "savedAt": "2026-10-27T08:59:20.829Z",
+   "v": "2.0.0",
+   "materials": 213,
+   "viewsAll": 149363,
+   "viewsEditorial": 124134
+  },
+  {
+   "id": "2026-08-31_2026-09-06",
+   "from": "2026-08-31",
+   "to": "2026-09-06",
+   "fileName": "institut-masovoyi-informaciyi_articles_2026-09-07_08-00-19.xlsx",
+   "fileHash": "e5306765e14b9d276340bf66f476ff3420a5a5616271da00e5918b27d9bc592d",
+   "savedAt": "2026-10-27T09:00:00.747Z",
+   "v": "2.0.0",
+   "materials": 254,
+   "viewsAll": 212411,
+   "viewsEditorial": 155993
+  },
+  {
+   "id": "2026-08-24_2026-08-30",
+   "from": "2026-08-24",
+   "to": "2026-08-30",
+   "fileName": "institut-masovoyi-informaciyi_articles_2026-08-31_07-56-52.xlsx",
+   "fileHash": "2232766241e8582e023dc6472d80480f158ccb5f57dd93f7ee2f28d33ad5d70e",
+   "savedAt": "2026-10-26T22:01:16.625Z",
+   "v": "2.0.0",
+   "materials": 217,
+   "viewsAll": 492086,
+   "viewsEditorial": 190047
+  }
+ ]
+}

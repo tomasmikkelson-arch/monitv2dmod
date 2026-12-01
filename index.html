@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Медіамоніторинг</title>
+<meta name="description" content="Звіти моніторингу згадок Інституту масової інформації за вигрузками Looqme.">
+<!-- Сайт закрито від пошукових систем: не індексувати сторінку, не переходити за посиланнями,
+     не зберігати копію, не показувати фрагменти й картинки в пошуку. -->
+<meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex, notranslate">
+<meta name="googlebot" content="noindex, nofollow, noarchive, nosnippet, noimageindex">
+<meta name="bingbot" content="noindex, nofollow, noarchive, nosnippet">
+<!-- Адресу сайту не передаємо медіа, на які ведуть посилання зі звітів -->
+<meta name="referrer" content="no-referrer">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Інститут масової інформації">
+<meta property="og:title" content="Моніторинг згадок ІМІ">
+<meta property="og:description" content="Щотижневий звіт: охоплення, теми й тексти ІМІ, медіа й експерти за вигрузками Looqme.">
+<meta property="og:url" content="https://tomasmikkelson-arch.github.io/imi-monitoring/">
+<meta property="og:image" content="https://tomasmikkelson-arch.github.io/imi-monitoring/assets/og-image.png">
+<meta property="og:image:width" content="2400">
+<meta property="og:image:height" content="1260">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:alt" content="Моніторинг згадок ІМІ — щотижневий звіт Інституту масової інформації">
+<meta property="og:locale" content="uk_UA">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Моніторинг згадок ІМІ">
+<meta name="twitter:description" content="Щотижневий звіт: охоплення, теми й тексти ІМІ, медіа й експерти за вигрузками Looqme.">
+<meta name="twitter:image" content="https://tomasmikkelson-arch.github.io/imi-monitoring/assets/og-image.png">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preload" href="assets/fonts/KyivTypeSans-Bold.woff2" as="font" type="font/woff2" crossorigin>
+<script>/* посилання на звіт: головну не показуємо навіть на мить */if(/[?&]r=/.test(location.search))document.documentElement.classList.add("route-report");</script>
+<link rel="stylesheet" href="assets/style.css?v=2.12.0">
+</head>
+<body>
+<div id="veil" class="veil" hidden>
+  <canvas id="grid"></canvas>
+  <div class="veil-label" id="veilSub">Завантаження</div>
+</div>
+
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="./" id="homeLink"><img src="assets/brand-a.svg" alt="Інститут масової інформації" width="141" height="50"><span>Моніторинг згадок</span></a>
+    <nav class="topnav" id="topnav"></nav>
+  </div>
+</header>
+
+<main>
+  <!-- Головна: завантаження файлу й архів -->
+  <section id="home">
+    <div class="wrap">
+      <div class="home-hero">
+        <h1>Моніторинг згадок ІМІ</h1>
+        <p>Завантажте вигрузку Looqme за тиждень чи місяць. Сервіс порахує підтверджене охоплення, згрупує матеріали за темами й текстами ІМІ, а готовий звіт можна зберегти в архів і поділитися посиланням.</p>
+      </div>
+      <div id="gate" class="drop">
+        <div class="drop-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15V3"/><path d="m7 8 5-5 5 5"/><path d="M4 15v3a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3v-3"/></svg>
+        </div>
+        <div>
+          <h2>Файл із Looqme</h2>
+          <p>Excel, аркуш «Статті», перший рядок — заголовки колонок. Перетягніть файл сюди або оберіть його на комп'ютері. Підрахунок іде у вашому браузері.</p>
+          <div class="row">
+            <button class="btn btn-primary btn-lg" id="pick" type="button"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><path d="M12 18v-6"/><path d="m9 14.5 3-3 3 3"/></svg>Обрати файл .xlsx</button>
+          </div>
+          <input id="file" type="file" accept=".xlsx,.xls,application/vnd.openxmlformats-officedocument.spreadsheetml.sheet" hidden>
+          <div class="err" id="err" hidden></div>
+        </div>
+      </div>
+      <div class="archive">
+        <div class="sec-head">
+          <h2>Збережені звіти</h2>
+          <p id="archHint">Звіти за періодами вигрузок Looqme. <a href="#" id="setupLink">Доступ до збереження</a></p>
+        </div>
+        <div id="archive" class="arch-list"><div class="arch-empty">Завантажуємо архів…</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Звіт -->
+  <section id="report" hidden>
+    <div class="wrap" id="reportRoot"></div>
+  </section>
+</main>
+
+<!-- Збереження в архів -->
+<div class="modal" id="saveModal" hidden role="dialog" aria-modal="true" aria-labelledby="saveTitle">
+  <div class="modal-card">
+    <h2 id="saveTitle">Зберегти звіт в архів</h2>
+    <p id="saveIntro">Звіт запишеться в архів сайту й з’явиться в списку на головній з постійним посиланням. Для запису потрібен доступ: відкрийте посилання-запрошення від адміністратора сайту або вставте ключ GitHub — це робиться один раз на пристрої.</p>
+    <details id="tokenHelp">
+      <summary style="cursor:pointer;font-weight:600;margin-bottom:8px">Як отримати ключ</summary>
+      <ol>
+        <li>Відкрийте <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">github.com/settings/personal-access-tokens/new</a> під акаунтом, який має доступ до репозиторію.</li>
+        <li>Repository access: <b>Only select repositories</b> → оберіть <b id="repoName">imi-monitoring</b>.</li>
+        <li>Permissions → Repository permissions → <b>Contents: Read and write</b>.</li>
+        <li>Натисніть Generate token і вставте ключ нижче.</li>
+      </ol>
+    </details>
+    <div id="tokenBox">
+      <label for="token">Ключ GitHub</label>
+      <input id="token" type="password" autocomplete="off" spellcheck="false" placeholder="github_pat_…">
+      <label class="check"><input type="checkbox" id="rememberToken" checked> Запам'ятати на цьому пристрої</label>
+    </div>
+    <p id="tokenSaved" hidden style="margin-top:12px">Збереження в архів на цьому пристрої увімкнено. <button type="button" class="more" id="forgetToken" style="margin:0">Вимкнути</button></p>
+    <div id="invite" class="invite" hidden>
+      <b>Посилання-запрошення для колег</b>
+      <p>Людина відкриває його один раз — і на її пристрої теж вмикається збереження звітів. Ні GitHub, ні ключ їй не потрібні. Надсилайте лише своїм: хто має це посилання, може записувати звіти в архів.</p>
+      <button class="btn btn-dark" type="button" id="copyInvite"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="15" r="4.5"/><path d="m11.2 11.8 8.3-8.3"/><path d="m17 6 2.5 2.5"/><path d="m14.5 8.5 2 2"/></svg>Скопіювати запрошення</button>
+    </div>
+    <div class="merr" id="saveErr" hidden></div>
+    <div class="acts">
+      <button class="btn btn-quiet" type="button" id="saveCancel">Закрити</button>
+      <button class="btn btn-primary" type="button" id="saveGo">Зберегти в архів</button>
+    </div>
+  </div>
+</div>
+
+<div class="tip" id="tip" role="tooltip"></div>
+
+<script src="assets/vendor/xlsx.full.min.js"></script>
+<script src="assets/engine.js?v=2.12.0"></script>
+<script src="assets/app.js?v=2.12.0"></script>
+</body>
+</html>

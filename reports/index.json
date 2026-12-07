@@ -1,6 +1,18 @@
 {
  "reports": [
   {
+   "id": "2026-11-30_2026-12-06",
+   "from": "2026-11-30",
+   "to": "2026-12-06",
+   "fileName": "institut-masovoyi-informaciyi_articles_2026-12-07_09-07-09.xlsx",
+   "fileHash": "9d416bd00253172c61dab300db6801268127d442ac782c468ee5e666bf87761c",
+   "savedAt": "2026-12-07T09:09:05.450Z",
+   "v": "2.0.0",
+   "materials": 344,
+   "viewsAll": 2328656,
+   "viewsEditorial": 2310950
+  },
+  {
    "id": "2026-11-01_2026-11-30",
    "from": "2026-11-01",
    "to": "2026-11-30",
